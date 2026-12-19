@@ -4,58 +4,63 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kumar Vaddi · Full Stack Developer</title>
-<meta name="description" content="Kumar Vaddi, Full Stack Developer in Hyderabad. 4 years of Node.js, MongoDB and React client work, and two complete SaaS products built end to end: VerifySnag and SchoolConnect.">
-<meta property="og:title" content="Kumar Vaddi · Full Stack Developer">
-<meta property="og:description" content="Node.js, MongoDB, React and React Native. 4 years of client work plus two complete SaaS products built end to end.">
+<meta name="description" content="Kumar Vaddi, Full Stack Developer in Hyderabad. 4 years of Node.js, MongoDB and React work across enterprise SAP, healthcare, e-commerce and internal tools, plus two complete SaaS products built end to end.">
+<!-- Link previews (LinkedIn, WhatsApp, Slack). Change the domain below if your Vercel URL is different. -->
 <meta property="og:type" content="website">
+<meta property="og:title" content="Kumar Vaddi · Full Stack Developer">
+<meta property="og:description" content="4 years of Node.js, MongoDB and React. Enterprise SAP, healthcare, e-commerce and internal tools, plus two SaaS products built end to end.">
+<meta property="og:url" content="https://kumar-portfolio.vercel.app/">
+<meta property="og:image" content="https://kumar-portfolio.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6F4EF">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2314161B'/><text x='50' y='67' font-size='48' text-anchor='middle' fill='%23F6F4EF' font-family='Georgia,serif' font-style='italic'>kv</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F6F4EF; --bg-2:#EFECE4; --surface:#FFFFFF; --surface-2:#F3F1EB;
-  --ink:#14161B; --muted:#565B68; --dim:#8A8E99; --line:#E2DED4; --line-2:#D3CEC2;
-  --accent:#2F49E8; --accent-soft:rgba(47,73,232,.08); --accent-ink:#FFFFFF; --good:#1F8A5B;
-  --shadow-sm:0 1px 2px rgba(20,22,27,.05);
-  --shadow:0 1px 2px rgba(20,22,27,.04),0 24px 48px -24px rgba(20,22,27,.18);
+  --bg:#F6F4EF; --surface:#FFFFFF; --surface-2:#F1EFE9;
+  --ink:#14161B; --muted:#4F5461; --dim:#666A75; --line:#E2DED4; --line-2:#CFCABE;
+  --accent:#2F49E8; --accent-soft:rgba(47,73,232,.08); --good:#1A7F52;
+  --shadow:0 1px 2px rgba(20,22,27,.04),0 24px 48px -28px rgba(20,22,27,.22);
   --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
   --body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   color-scheme:light;
 }
 :root[data-theme="dark"]{
-  --bg:#0E0F12; --bg-2:#131418; --surface:#17181D; --surface-2:#1D1F25;
-  --ink:#ECEAE4; --muted:#A3A6AF; --dim:#71747E; --line:#26282F; --line-2:#33363E;
-  --accent:#7C8CFF; --accent-soft:rgba(124,140,255,.12); --accent-ink:#0E0F12; --good:#4CC38A;
-  --shadow-sm:none; --shadow:0 24px 48px -24px rgba(0,0,0,.6);
+  --bg:#0E0F12; --surface:#17181D; --surface-2:#1E2026;
+  --ink:#ECEAE4; --muted:#B0B3BC; --dim:#9497A1; --line:#272930; --line-2:#363940;
+  --accent:#8796FF; --accent-soft:rgba(135,150,255,.12); --good:#4CC38A;
+  --shadow:0 24px 48px -24px rgba(0,0,0,.6);
   color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;transition:background .3s,color .3s}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
-::selection{background:var(--accent);color:var(--accent-ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
 .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
-.label{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
-em{font-style:italic}
-.serif{font-family:var(--serif);font-weight:400}
+.label{font-family:var(--mono);font-size:.74rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
 
 /* Nav */
-header.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
 header.top.scrolled{border-bottom-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:.98rem;letter-spacing:-.01em}
-.mono-mark{width:32px;height:32px;border-radius:9px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:1.15rem;line-height:1}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:.98rem}
+.mark{width:32px;height:32px;border-radius:9px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:1.15rem;line-height:1}
 .nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
 .nav ul a{display:block;padding:8px 12px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500;transition:color .2s,background .2s}
 .nav ul a:hover,.nav ul a.active{color:var(--ink);background:var(--surface-2)}
 .nav-r{display:flex;align-items:center;gap:8px}
-.icon-btn{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.icon-btn{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none}
 .icon-btn svg{width:17px;height:17px}
 .icon-btn .sun{display:none}
 :root[data-theme="dark"] .icon-btn .sun{display:block}
@@ -63,144 +68,140 @@ header.top.scrolled{border-bottom-color:var(--line)}
 @media (max-width:880px){.nav ul{display:none}}
 
 /* Buttons */
-.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:.94rem;text-decoration:none;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);transition:transform .2s,border-color .2s,background .2s;cursor:pointer;font-family:inherit;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:10px;font-weight:600;font-size:.94rem;text-decoration:none;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);transition:transform .2s,border-color .2s;cursor:pointer;font-family:inherit;white-space:nowrap}
 .btn:hover{transform:translateY(-1px);border-color:var(--ink)}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn.sm{padding:9px 14px;font-size:.88rem}
 .btn svg{width:16px;height:16px;flex:none}
 
 /* Hero */
-.hero{padding:clamp(36px,6vw,72px) 0 clamp(56px,8vw,96px)}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,64px);align-items:center}
+.hero{padding:clamp(40px,7vw,88px) 0 clamp(56px,8vw,88px)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,5vw,64px);align-items:center}
 @media (max-width:980px){.hero-grid{grid-template-columns:1fr}}
-.status{display:inline-flex;align-items:center;gap:9px;font-size:.86rem;font-weight:500;color:var(--muted);margin-bottom:22px}
-.status i{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px color-mix(in srgb,var(--good) 18%,transparent)}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,4.8vw,3.9rem);line-height:1.04;letter-spacing:-.02em;margin:0 0 22px}
+.status{display:inline-flex;align-items:center;gap:9px;font-size:.88rem;font-weight:500;color:var(--muted);margin-bottom:20px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px color-mix(in srgb,var(--good) 18%,transparent);flex:none}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,5vw,4.1rem);line-height:1.04;letter-spacing:-.02em;margin:0 0 20px}
 .hero h1 em{color:var(--accent)}
-.lede{font-size:clamp(1.04rem,1.4vw,1.14rem);color:var(--muted);max-width:34em;margin:0 0 30px}
+.lede{font-size:clamp(1.04rem,1.4vw,1.15rem);color:var(--muted);max-width:36em;margin:0 0 28px}
 .lede strong{color:var(--ink);font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
-.cta .btn{padding:12px 18px}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;border-top:1px solid var(--line)}
-.facts div{padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
-.facts div:nth-child(odd){border-right:1px solid var(--line)}
-.facts div:nth-child(even){padding-left:16px}
-.facts dt{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:2px}
-.facts dd{margin:0;font-weight:600;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:0;margin:34px 0 0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+@media (max-width:720px){.facts{grid-template-columns:1fr 1fr}}
+.facts div{padding:12px 18px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+@media (max-width:720px){.facts div{border-bottom:1px solid var(--line)}.facts div:nth-child(2n){border-right:0}.facts div:nth-child(n+3){border-bottom:0}}
+.facts dt{font-family:var(--mono);font-size:.68rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.facts dd{margin:2px 0 0;font-weight:600;font-size:.95rem;white-space:nowrap}
 
-/* Product stage */
-.stage{position:relative;padding:0 0 56px 0}
-.browser{border-radius:14px;overflow:hidden;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
-.browser .bar{display:flex;align-items:center;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--surface-2)}
-.browser .bar i{width:9px;height:9px;border-radius:50%;background:var(--line-2)}
-.browser .bar span{margin-left:10px;font-family:var(--mono);font-size:.7rem;color:var(--dim)}
-.phone{position:absolute;left:-28px;bottom:0;width:30%;min-width:132px;border-radius:22px;padding:6px;background:#111;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
-.phone img{border-radius:17px}
-@media (max-width:980px){.phone{left:auto;right:12px}}
-.stage figcaption{margin-top:14px;padding-left:30%;font-size:.84rem;color:var(--dim)}
-@media (max-width:980px){.stage figcaption{padding-left:0}}
+/* Hero project teasers */
+.teasers{display:grid;gap:14px}
+.teaser{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;padding:12px;border-radius:16px;border:1px solid var(--line);background:var(--surface);text-decoration:none;box-shadow:var(--shadow);transition:transform .25s,border-color .25s}
+.teaser:hover{transform:translateY(-2px);border-color:var(--line-2)}
+.teaser .th{width:120px;height:84px;border-radius:10px;overflow:hidden;background:var(--surface-2);border:1px solid var(--line)}
+.teaser .th img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.teaser b{display:block;font-size:1rem}
+.teaser span{display:block;font-size:.88rem;color:var(--muted);line-height:1.45}
+.teaser small{display:inline-flex;gap:6px;margin-top:6px;font-size:.78rem;font-weight:600;color:var(--accent)}
+.teasers .label{margin-bottom:-2px}
 
 /* Sections */
-section.block{padding:clamp(72px,10vw,120px) 0;border-top:1px solid var(--line)}
-.sec-head{display:grid;grid-template-columns:1fr 1.2fr;gap:24px 64px;align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+section.block{padding:clamp(64px,9vw,112px) 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:20px 64px;align-items:end;margin-bottom:clamp(32px,5vw,52px)}
 @media (max-width:880px){.sec-head{grid-template-columns:1fr}}
-.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.04;letter-spacing:-.015em;margin:10px 0 0}
-.sec-head p{margin:0;color:var(--muted);max-width:36em}
-
-/* Case studies */
-.case{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);padding:clamp(28px,4vw,44px);background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-sm)}
-.case + .case{margin-top:28px}
-@media (max-width:980px){.case{grid-template-columns:1fr}}
-.case-meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-bottom:14px}
-.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.76rem;font-weight:600}
-.case h3{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.4vw,2.7rem);line-height:1.05;margin:0 0 10px;letter-spacing:-.01em}
-.case .pitch{font-size:1.06rem;color:var(--ink);margin:0 0 22px}
-.case h4{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:500;margin:22px 0 8px}
-.case p{margin:0;color:var(--muted)}
-.case ul{margin:0;padding:0;list-style:none}
-.case ul li{position:relative;padding-left:18px;color:var(--muted);margin:7px 0;font-size:.98rem}
-.case ul li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:1.5px;background:var(--accent)}
-.case ul li b{color:var(--ink);font-weight:600}
-.numbers{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:26px}
-.numbers div{background:var(--surface);padding:14px 16px}
-.numbers b{display:block;font-family:var(--serif);font-weight:400;font-size:1.9rem;line-height:1.1}
-.numbers span{font-size:.82rem;color:var(--muted)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
-.tag{font-family:var(--mono);font-size:.74rem;padding:4px 9px;border-radius:6px;border:1px solid var(--line);color:var(--muted);background:var(--bg)}
-.case-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.shots{display:grid;gap:14px;align-content:start}
-.shots .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.shot{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--surface-2);cursor:zoom-in;transition:transform .3s,box-shadow .3s}
-.shot:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
-.shot.tall{border-radius:18px}
-.shot-cap{font-size:.8rem;color:var(--dim);margin:6px 2px 0}
-.arch{border:1px dashed var(--line-2);border-radius:12px;padding:16px;font-family:var(--mono);font-size:.74rem;color:var(--muted);display:grid;gap:8px}
-.arch .lane{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.arch .node{padding:6px 10px;border-radius:7px;background:var(--surface-2);border:1px solid var(--line);color:var(--ink)}
-.arch .arrow{color:var(--dim)}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.2vw,3.3rem);line-height:1.05;letter-spacing:-.015em;margin:10px 0 0}
+.sec-head h2 em{color:var(--accent)}
+.sec-head p{margin:0;color:var(--muted);max-width:34em}
 
 /* Experience */
-.job{display:grid;grid-template-columns:220px 1fr;gap:16px 48px;padding:36px 0;border-top:1px solid var(--line)}
-.job:first-child{border-top:0;padding-top:0}
+.job{display:grid;grid-template-columns:200px 1fr;gap:12px 48px;padding:36px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
 @media (max-width:880px){.job{grid-template-columns:1fr}}
-.job .when{font-family:var(--mono);font-size:.82rem;color:var(--muted)}
-.job .when .now{display:inline-block;margin-top:6px;color:var(--good);font-size:.76rem}
+.job .when{font-family:var(--mono);font-size:.82rem;font-weight:500;color:var(--muted)}
+.job .when .now{display:block;margin-top:6px;color:var(--good)}
 .job h3{font-size:1.3rem;font-weight:600;letter-spacing:-.01em;margin:0}
-.job .org{color:var(--muted);margin:2px 0 14px}
-.job .story{margin:0 0 18px;color:var(--ink);max-width:44em}
-.highlight{display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:12px;background:var(--accent-soft);margin:0 0 20px;max-width:44em}
-.highlight b{font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1;color:var(--accent)}
-.highlight span{font-size:.94rem}
-.work-list{display:grid;gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
-.work{display:grid;grid-template-columns:170px 1fr;gap:6px 24px;padding:16px 18px;border-top:1px solid var(--line)}
+.job .org{color:var(--muted);margin:2px 0 12px}
+.job .story{margin:0 0 18px;max-width:46em}
+.highlight{display:flex;gap:16px;align-items:center;padding:14px 18px;border-radius:12px;background:var(--accent-soft);margin:0 0 14px}
+.highlight b{font-family:var(--serif);font-weight:400;font-size:2.1rem;line-height:1;color:var(--accent)}
+.work-list{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.work{display:grid;grid-template-columns:170px 1fr;gap:4px 24px;padding:16px 18px;border-top:1px solid var(--line)}
 .work:first-child{border-top:0}
 @media (max-width:640px){.work{grid-template-columns:1fr}}
 .work .nm{font-weight:600}
-.work .nm small{display:block;font-weight:400;font-family:var(--mono);font-size:.72rem;color:var(--dim);margin-top:2px}
-.work p{margin:0;color:var(--muted);font-size:.96rem}
+.work .nm small{display:block;font-weight:500;font-family:var(--mono);font-size:.72rem;color:var(--dim);margin-top:2px}
+.work p{margin:0;color:var(--muted);font-size:.97rem}
 
-/* Principles */
-.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-@media (max-width:880px){.principles{grid-template-columns:1fr}}
-.principles div{background:var(--surface);padding:28px}
-.principles .n{font-family:var(--mono);font-size:.74rem;color:var(--accent)}
-.principles h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;margin:8px 0 8px;line-height:1.1}
-.principles p{margin:0;color:var(--muted);font-size:.97rem}
+/* Projects */
+.project{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:start;padding:clamp(24px,3.5vw,40px);background:var(--surface);border:1px solid var(--line);border-radius:22px}
+.project + .project{margin-top:24px}
+@media (max-width:980px){.project{grid-template-columns:1fr}}
+.project .meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:12px}
+.pill{display:inline-flex;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.76rem;font-weight:600}
+.project h3{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.2vw,2.6rem);line-height:1.05;margin:0 0 10px}
+.project .summary{margin:0 0 18px;font-size:1.05rem}
+.outcomes{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.outcomes li{display:grid;grid-template-columns:22px 1fr;gap:8px;color:var(--muted);font-size:.98rem}
+.outcomes li::before{content:"";width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232F49E8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+.outcomes b{color:var(--ink);font-weight:600}
+.built{margin:18px 0 0;font-size:.9rem;color:var(--muted)}
+.built b{color:var(--ink);font-weight:600}
+.avail{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:20px}
+.avail span{font-size:.86rem;color:var(--muted)}
+details.eng{margin-top:22px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+details.eng summary{list-style:none;cursor:pointer;padding:12px 16px;font-weight:600;font-size:.92rem;display:flex;justify-content:space-between;align-items:center}
+details.eng summary::-webkit-details-marker{display:none}
+details.eng summary::after{content:"+";font-size:1.2rem;color:var(--dim);transition:transform .2s}
+details.eng[open] summary::after{transform:rotate(45deg)}
+details.eng .in{padding:0 16px 16px;font-size:.93rem;color:var(--muted)}
+details.eng ul{margin:0;padding-left:18px}
+details.eng li{margin:6px 0}
+details.eng li b{color:var(--ink)}
+.flow{list-style:none;counter-reset:f;margin:12px 0 0!important;padding:0!important;display:grid;gap:6px}
+.flow li{counter-increment:f;display:grid;grid-template-columns:24px 1fr;gap:8px;align-items:start;margin:0!important}
+.flow li::before{content:counter(f);width:20px;height:20px;border-radius:50%;background:var(--surface);border:1px solid var(--line-2);display:grid;place-items:center;font-family:var(--mono);font-size:.68rem;color:var(--ink);margin-top:2px}
+.media{position:sticky;top:90px;display:grid;gap:12px}
+@media (max-width:980px){.media{position:static}}
+.frame{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--surface-2);box-shadow:var(--shadow);cursor:zoom-in}
+.frame .bar{display:flex;align-items:center;gap:6px;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--surface)}
+.frame .bar i{width:8px;height:8px;border-radius:50%;background:var(--line-2)}
+.frame .bar span{margin-left:8px;font-size:.72rem;color:var(--dim)}
+.phones,.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.phone{margin:0;border-radius:20px;padding:5px;background:#121317;cursor:zoom-in;box-shadow:var(--shadow)}
+.phone img{border-radius:15px;aspect-ratio:400/560;object-fit:cover;object-position:top;width:100%}
+.cap{font-size:.84rem;color:var(--dim);margin:0}
+.zoom-hint{font-size:.78rem;color:var(--dim)}
 
 /* Skills */
 .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
 @media (max-width:880px){.skills{grid-template-columns:1fr}}
-.skill{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:18px 0;border-top:1px solid var(--line)}
+.skill{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
 .skill h3{margin:0;font-size:.95rem;font-weight:600}
 .skill p{margin:0;color:var(--muted);font-size:.96rem}
-.edu{margin-top:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:baseline;padding:24px 28px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.edu{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;align-items:center;padding:22px 26px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
 .edu h3{margin:0;font-size:1.05rem;font-weight:600}
 .edu p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
-.edu .note{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--ink)}
+.edu .note{font-family:var(--serif);font-style:italic;font-size:1.25rem}
 
 /* Contact */
-.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,6vw,5rem);line-height:1;letter-spacing:-.02em;margin:12px 0 18px}
+.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.02em;margin:12px 0 16px}
 .contact h2 em{color:var(--accent)}
-.contact .sub{color:var(--muted);max-width:38em;margin:0 0 32px}
-.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-@media (max-width:880px){.contact-grid{grid-template-columns:1fr 1fr}}
+.contact .sub{color:var(--muted);max-width:40em;margin:0 0 28px}
+.contact-grid{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+@media (max-width:980px){.contact-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.contact-grid{grid-template-columns:1fr}}
-.contact-grid a,.contact-grid button{display:block;text-align:left;background:var(--surface);padding:20px;text-decoration:none;border:0;font:inherit;color:inherit;cursor:pointer;transition:background .2s}
+.contact-grid a,.contact-grid button{display:block;text-align:left;background:var(--surface);padding:18px 20px;text-decoration:none;border:0;font:inherit;color:inherit;cursor:pointer;transition:background .2s}
 .contact-grid a:hover,.contact-grid button:hover{background:var(--surface-2)}
-.contact-grid small{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
-.contact-grid span{font-weight:600;font-size:.95rem;word-break:break-word}
-footer{padding:32px 0 40px;border-top:1px solid var(--line);margin-top:clamp(72px,10vw,120px);font-size:.86rem;color:var(--dim)}
+.contact-grid small{display:block;font-family:var(--mono);font-size:.68rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+.contact-grid span{font-weight:600;font-size:.94rem;overflow-wrap:anywhere}
+footer{padding:28px 0 36px;border-top:1px solid var(--line);margin-top:clamp(64px,9vw,104px);font-size:.86rem;color:var(--dim)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{text-decoration:none}
 
-/* Reveal */
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
-.reveal.in{opacity:1;transform:none}
-.no-js .reveal{opacity:1;transform:none}
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1)}
+.reveal.in,.no-js .reveal{opacity:1;transform:none}
 
-/* Lightbox */
-dialog#lb{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh}
-dialog#lb::backdrop{background:rgba(10,10,12,.78);backdrop-filter:blur(4px)}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(1280px,94vw);max-height:92vh}
+dialog#lb::backdrop{background:rgba(10,10,12,.8);backdrop-filter:blur(4px)}
 dialog#lb img{max-height:88vh;width:auto;border-radius:12px;margin:0 auto}
 dialog#lb button{position:fixed;top:16px;right:16px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#111;font-size:1.3rem;cursor:pointer}
 </style>
@@ -209,10 +210,10 @@ dialog#lb button{position:fixed;top:16px;right:16px;width:40px;height:40px;borde
 
 <header class="top" id="topbar">
   <div class="wrap nav">
-    <a class="brand" href="#top"><span class="mono-mark">kv</span>Kumar Vaddi</a>
+    <a class="brand" href="#top"><span class="mark">kv</span>Kumar Vaddi</a>
     <ul>
-      <li><a href="#work">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -232,137 +233,34 @@ dialog#lb button{position:fixed;top:16px;right:16px;width:40px;height:40px;borde
   <div class="wrap hero-grid">
     <div>
       <div class="status"><i></i>Open to full stack &amp; backend roles · Hyderabad or remote</div>
-      <h1>I build production systems end to end: <em>API, database, web and mobile.</em></h1>
-      <p class="lede">I’m <strong>Kumar Vaddi</strong>, a Node.js and React developer with <strong>4 years</strong> of client work in enterprise SAP, healthcare, e-commerce and property inspection. On my own time I built <strong>VerifySnag</strong> and <strong>SchoolConnect</strong>, two complete SaaS products, from the data model to the Android app.</p>
+      <h1>Full stack developer who builds the <em>whole product,</em> not just the ticket.</h1>
+      <p class="lede">I’m <strong>Kumar Vaddi</strong>. For 4 years I’ve built Node.js, MongoDB and React systems for enterprise SAP, healthcare, e-commerce and internal company tools. Outside work I designed and built two complete SaaS products on my own.</p>
       <div class="cta">
         <a class="btn primary" href="resume.pdf" download="Kumar-Vaddi-Resume.pdf">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download resume</a>
-        <a class="btn" href="#work">See the projects
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn" href="#experience">View experience</a>
         <a class="btn" href="mailto:vaddikumar809@gmail.com">Email me</a>
       </div>
       <dl class="facts">
-        <div><dt>Experience</dt><dd>4 years · since Nov 2022</dd></div>
-        <div><dt>Currently</dt><dd>Full Stack Developer, IT Radiant</dd></div>
-        <div><dt>Core stack</dt><dd>Node.js · MongoDB · React</dd></div>
-        <div><dt>Also ships</dt><dd>Next.js · React Native · Azure</dd></div>
+        <div><dt>Experience</dt><dd>4 years</dd></div>
+        <div><dt>Current</dt><dd>IT Radiant</dd></div>
+        <div><dt>Stack</dt><dd>Node · MongoDB · React</dd></div>
+        <!-- TODO: replace "On request" with your real notice period, e.g. "30 days" -->
+        <div><dt>Notice period</dt><dd>On request</dd></div>
       </dl>
     </div>
 
-    <figure class="stage reveal" style="margin:0">
-      <div class="browser">
-        <div class="bar"><i></i><i></i><i></i><span>VerifySnag · web console</span></div>
-        <img src="assets/vsnag-dashboard.webp" width="1200" height="750" alt="VerifySnag web console dashboard showing active projects, pending approvals, inspection activity and open defects." fetchpriority="high">
-      </div>
-      <div class="phone"><img src="assets/vsnag-app-checklist.webp" width="400" height="850" alt="VerifySnag Android app: room checklist where the inspector marks an issue and picks the defect."></div>
-      <figcaption>VerifySnag, my construction inspection platform: web console for QC and admins, Android app for inspectors.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="block" id="work">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <div class="label">Personal projects</div>
-        <h2>Two products I built <em>from scratch.</em></h2>
-      </div>
-      <p>My client work is under NDA, so these are the projects I can show in full. I did all of it myself: product design, data model, API, web, mobile, tests and deployment.</p>
+    <div class="teasers reveal">
+      <div class="label">Products I built on my own</div>
+      <a class="teaser" href="#verifysnag">
+        <span class="th"><img src="assets/vsnag-dashboard.webp" width="1200" height="750" alt=""></span>
+        <span><b>VerifySnag</b><span>Construction inspection: web console plus Android app</span><small>See the project →</small></span>
+      </a>
+      <a class="teaser" href="#schoolconnect">
+        <span class="th"><img src="assets/schoolconnect-dashboard.webp" width="1600" height="1000" alt=""></span>
+        <span><b>SchoolConnect</b><span>Homework updates to parents by SMS and WhatsApp</span><small>See the project →</small></span>
+      </a>
     </div>
-
-    <!-- VerifySnag -->
-    <article class="case reveal">
-      <div>
-        <div class="case-meta"><span class="pill">Personal project · 2026</span><span class="label">Construction · Quality control</span></div>
-        <h3>VerifySnag</h3>
-        <p class="pitch">An inspection platform for construction projects. Inspectors check every flat on an Android app, QC approves on the web, and the builder gets a PDF report.</p>
-
-        <h4>The problem</h4>
-        <p>Before a flat is handed over, every room is checked for defects. On paper, photos get lost, nobody can see which fixes are done, and the final report is put together by hand.</p>
-
-        <h4>What I built</h4>
-        <ul>
-          <li><b>Three apps, one codebase:</b> an Express 5 API, a React 19 web console and an Expo / React Native Android app, sharing one TypeScript package of types, Zod schemas and business rules.</li>
-          <li><b>Works offline in the field:</b> every edit and photo is saved on the phone first and syncs when the signal returns. Photos are stamped with time, GPS and unit, and can be marked up.</li>
-          <li><b>Review loop:</b> QC approves or sends work back with per-room comments, and the resubmission shows what changed, side by side.</li>
-          <li><b>Reports and exports:</b> a PDF report is generated on approval, and defect lists export to Excel or ZIP per project or tower.</li>
-        </ul>
-
-        <h4>Engineering decisions</h4>
-        <ul>
-          <li><b>One rulebook:</b> validation and completion rules live in the shared package, so the web, mobile and API can’t disagree.</li>
-          <li><b>Security beyond login:</b> rotating refresh tokens with reuse detection, per-project role checks, signed file URLs and re-encoded image uploads.</li>
-          <li><b>Built to be run:</b> Application Insights on the API, Sentry on the app, and background jobs that clean up photos and repair unit status.</li>
-        </ul>
-
-        <div class="numbers">
-          <div><b>1,000+</b><span>automated tests: Vitest, Supertest, Jest, Playwright</span></div>
-          <div><b>3 apps</b><span>API, web console and Android, one shared package</span></div>
-          <div><b>145</b><span>standard room types in a configurable checklist library</span></div>
-          <div><b>4 roles</b><span>Super Admin, Admin, QC and Inspector</span></div>
-        </div>
-        <div class="tags"><span class="tag">TypeScript</span><span class="tag">Express 5</span><span class="tag">MongoDB</span><span class="tag">React 19</span><span class="tag">React Native · Expo</span><span class="tag">TanStack Query</span><span class="tag">Tailwind CSS</span><span class="tag">PDFKit</span><span class="tag">Azure</span></div>
-        <div class="case-links">
-          <a class="btn sm" href="mailto:vaddikumar809@gmail.com?subject=VerifySnag%20walkthrough">Ask for a live walkthrough</a>
-        </div>
-      </div>
-      <div class="shots">
-        <figure class="shot" style="margin:0"><img src="assets/vsnag-inspection.webp" width="1200" height="750" loading="lazy" alt="VerifySnag inspection detail: quality score 78 of 100, 10 of 10 rooms completed, issues by severity with photos."></figure>
-        <p class="shot-cap">Inspection detail: quality score, issues by severity, and photo evidence for each room.</p>
-        <div class="row">
-          <figure class="shot tall" style="margin:0"><img src="assets/vsnag-app-today.webp" width="400" height="852" loading="lazy" alt="VerifySnag Android app: today's list of flats to inspect with progress."></figure>
-          <figure class="shot tall" style="margin:0"><img src="assets/vsnag-app-checklist.webp" width="400" height="850" loading="lazy" alt="VerifySnag Android app: step 2 of 3, the room checklist."></figure>
-        </div>
-        <p class="shot-cap">Inspector app: today’s flats, then a guided three-step checklist per room.</p>
-      </div>
-    </article>
-
-    <!-- SchoolConnect -->
-    <article class="case reveal">
-      <div>
-        <div class="case-meta"><span class="pill">Personal project · 2026</span><span class="label">Education · SaaS</span></div>
-        <h3>SchoolConnect</h3>
-        <p class="pitch">A multi-school SaaS platform. A teacher publishes the day’s homework once, and every parent gets it by SMS or WhatsApp.</p>
-
-        <h4>The problem</h4>
-        <p>Homework goes out through scattered WhatsApp groups and phone calls. The school has no record of which parents actually received it.</p>
-
-        <h4>What I built</h4>
-        <ul>
-          <li><b>Next.js 16 with a layered backend</b> (routes → services → models) on MongoDB, for three roles: platform admin, school admin and teacher.</li>
-          <li><b>A messaging pipeline:</b> publishing creates one message per student, phone number and channel. A background worker sends them, retries with backoff (1 min up to 1 hour), and delivery receipts update the status live.</li>
-          <li><b>Built for India:</b> parent consent, DLT-registered SMS templates and the WhatsApp Cloud API, with a preview of SMS parts so the school sees the cost before sending.</li>
-          <li><b>Running a school:</b> fees and payments, Excel student import, an audit log, and encrypted backups with one-click restore.</li>
-        </ul>
-
-        <h4>Engineering decisions</h4>
-        <ul>
-          <li><b>Data isolation that fails safe:</b> any school-scoped query without a school filter throws an error, and the school ID comes only from the signed session.</li>
-          <li><b>No duplicate messages:</b> unique delivery keys plus atomic publish and atomic worker claims, so a double click or a second server never messages a parent twice.</li>
-          <li><b>Backups you can trust:</b> AES-256-GCM encryption, a SHA-256 manifest, a safety backup before every restore, and the restore runs in one database transaction.</li>
-        </ul>
-
-        <div class="numbers">
-          <div><b>5 layers</b><span>of data isolation between schools</span></div>
-          <div><b>3 roles</b><span>platform admin, school admin, teacher</span></div>
-          <div><b>2 channels</b><span>SMS and WhatsApp, each with delivery receipts</span></div>
-          <div><b>20</b><span>MongoDB models with compound indexes</span></div>
-        </div>
-        <div class="tags"><span class="tag">Next.js 16</span><span class="tag">TypeScript</span><span class="tag">MongoDB</span><span class="tag">Tailwind CSS 4</span><span class="tag">Zod</span><span class="tag">JWT</span><span class="tag">WhatsApp Cloud API</span><span class="tag">Azure Blob</span></div>
-        <div class="case-links">
-          <a class="btn sm" href="mailto:vaddikumar809@gmail.com?subject=SchoolConnect%20walkthrough">Ask for a live walkthrough</a>
-        </div>
-      </div>
-      <div class="shots">
-        <figure class="shot" style="margin:0"><img src="assets/schoolconnect-landing.png" width="2160" height="1350" loading="lazy" alt="SchoolConnect product page: tell every parent today's homework in one click, with the school dashboard below."></figure>
-        <p class="shot-cap">Product page with the school dashboard.</p>
-        <div class="arch" aria-label="SchoolConnect architecture">
-          <div class="label" style="margin-bottom:2px">How a homework message flows</div>
-          <div class="lane"><span class="node">Teacher publishes</span><span class="arrow">→</span><span class="node">One message per parent · channel</span><span class="arrow">→</span><span class="node">Queue</span></div>
-          <div class="lane"><span class="node">Worker sends · retries</span><span class="arrow">→</span><span class="node">SMS / WhatsApp</span><span class="arrow">→</span><span class="node">Receipts → live status</span></div>
-        </div>
-      </div>
-    </article>
   </div>
 </section>
 
@@ -371,57 +269,126 @@ dialog#lb button{position:fixed;top:16px;right:16px;width:40px;height:40px;borde
     <div class="sec-head reveal">
       <div>
         <div class="label">Experience</div>
-        <h2>Four years of <em>client work.</em></h2>
+        <h2>Four years, <em>seven production systems.</em></h2>
       </div>
-      <p>Two companies and seven production systems. Each line below is what I owned and what it changed.</p>
+      <p>Two companies, from enterprise SAP integrations to the internal tools a company runs on. Each line is what I built and what it was for.</p>
     </div>
 
     <div class="job reveal">
-      <div class="when">Dec 2025 – Present<br><span class="now">● Current role</span></div>
+      <div class="when">Dec 2025 – Present<span class="now">● Current role</span></div>
       <div>
         <h3>Full Stack Developer</h3>
         <p class="org">IT Radiant</p>
-        <p class="story">I build SAP-integrated enterprise applications and the company’s internal tools end to end: Node.js and Next.js APIs, MongoDB data models and the React screens teams use every day.</p>
+        <p class="story">I build SAP-integrated enterprise applications and the company’s own internal tools end to end, from Node.js and Next.js backends to the screens teams use every day.</p>
         <div class="work-list">
-          <div class="work"><div class="nm">iContract<small>Enterprise · SAP</small></div><p>Enterprise contract platform. I built the APIs and React screens that validate contracts, process chargebacks and create credit memos automatically, feeding SAP financial workflows.</p></div>
-          <div class="work"><div class="nm">HRMS<small>Internal tool · Next.js</small></div><p>The company’s HR system, built on Next.js. It covers the employee lifecycle in one place: interview scheduling and feedback, onboarding new joiners, and offboarding when people leave.</p></div>
-          <div class="work"><div class="nm">ITR Desk<small>Internal tool</small></div><p>The company’s ticketing system, built end to end by me: role-based access, status workflows, comments and notifications, with live dashboards for users and admins.</p></div>
+          <div class="work"><div class="nm">iContract<small>Enterprise · SAP</small></div><p>Contract validation platform: checks contracts, processes chargebacks and creates credit memos automatically, feeding SAP financial workflows.</p></div>
+          <div class="work"><div class="nm">HRMS<small>Internal · Next.js</small></div><p>The company’s HR system for the whole employee journey in one place: interviews, onboarding new joiners and offboarding.</p></div>
+          <div class="work"><div class="nm">ITR Desk<small>Internal tool</small></div><p>The company’s ticketing system: raise, assign and track requests, with role-based access, notifications and live dashboards for staff and admins.</p></div>
         </div>
       </div>
     </div>
 
     <div class="job reveal">
-      <div class="when">Nov 2022 – Dec 2025<br>3 years 1 month</div>
+      <div class="when">Nov 2022 – Dec 2025<span style="display:block;margin-top:6px">3 years</span></div>
       <div>
         <h3>Junior Software Developer</h3>
         <p class="org">Versatile Commerce LLP</p>
-        <p class="story">I joined as a junior developer straight after moving from mechanical engineering into software. Over three years I grew from building backend modules to owning services end to end: Azure deployments and CI/CD, production monitoring, API documentation and daily calls with clients.</p>
-        <div class="highlight"><b>40%</b><span>faster API responses after I reworked MongoDB queries and indexes.</span></div>
+        <p class="story">I joined as a junior after moving from mechanical engineering into software, and grew into owning services end to end: Azure deployments and CI/CD, production monitoring, API documentation and daily calls with clients.</p>
+        <div class="highlight"><b>40%</b><span>faster API responses after I reworked the MongoDB queries and indexes.</span></div>
         <div class="work-list">
-          <div class="work"><div class="nm">AM2PM<small>Healthcare · 2025</small></div><p>Home doctor visits for elderly patients. I built booking and live availability, the care record (vitals, prescriptions, visit logs), automated reminders and PDF health reports, split into microservices.</p></div>
-          <div class="work"><div class="nm">AgriFabrix<small>E-commerce · 2025</small></div><p>An agricultural marketplace. I built seller onboarding and verification, the catalogue, cart, orders and payments, in a layered TypeScript codebase with paginated MongoDB aggregations.</p></div>
-          <div class="work"><div class="nm">Automated FTP<small>Data integration · 2024</small></div><p>Replaced manual file moves between servers with scheduled SFTP transfers that retry and recover on their own, convert CSV, XLSX and TXT files, and log everything to a React dashboard.</p></div>
-          <div class="work"><div class="nm">PropChk<small>Property inspection · 2022–24</small></div><p>An inspection platform for homes and offices. I built the defect workflows with photos, contractor assignment and approvals, and automated PDF reports with before/after photos and health scores.</p></div>
+          <div class="work"><div class="nm">AM2PM<small>Healthcare · 2025</small></div><p>Home doctor visits for elderly patients: booking and availability, care records, automatic reminders and PDF health reports.</p></div>
+          <div class="work"><div class="nm">AgriFabrix<small>E-commerce · 2025</small></div><p>Agricultural marketplace: seller onboarding, product catalogue, cart, orders and payments.</p></div>
+          <div class="work"><div class="nm">Automated FTP<small>Data integration · 2024</small></div><p>Replaced manual file moves between servers with scheduled transfers that retry on their own, plus a dashboard to track them.</p></div>
+          <div class="work"><div class="nm">PropChk<small>Property inspection · 2022–24</small></div><p>Inspection platform for homes and offices: defect tracking with photos, contractor approvals and automatic PDF reports.</p></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="block" id="how">
+<section class="block" id="projects">
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
-        <div class="label">How I work</div>
-        <h2>What a team <em>gets with me.</em></h2>
+        <div class="label">Personal projects</div>
+        <h2>Two products, <em>built end to end.</em></h2>
       </div>
-      <p>The habits that show up in both the client work and the personal projects.</p>
+      <p>Client work is under NDA, so these are what I can show in full. I designed and built both myself, from the database to the final screens.</p>
     </div>
-    <div class="principles reveal">
-      <div><span class="n">01</span><h3>I talk to clients</h3><p>Daily client calls since my first year. I turn requirements into API contracts, document them in Swagger and support QA through to release.</p></div>
-      <div><span class="n">02</span><h3>I think about production</h3><p>Logging, monitoring and alerts are part of the feature, so problems are caught before users report them, not after.</p></div>
-      <div><span class="n">03</span><h3>I test what matters</h3><p>Integration tests run against a real database, not just mocks. VerifySnag ships with over a thousand automated tests.</p></div>
-    </div>
+
+    <article class="project reveal" id="verifysnag">
+      <div>
+        <div class="meta"><span class="pill">Personal project · 2026</span><span class="label">Construction</span></div>
+        <h3>VerifySnag</h3>
+        <p class="summary">Before a new flat is handed over, every room is checked for defects. VerifySnag replaces the paper checklist: inspectors use an Android app, QC reviews on the web, and the builder gets a report.</p>
+        <ul class="outcomes">
+          <li><span><b>Works offline on site:</b> inspectors keep working with no signal, and everything syncs later.</span></li>
+          <li><span><b>Photo evidence:</b> every defect photo is stamped with time, location and flat number.</span></li>
+          <li><span><b>One-click reports:</b> a PDF report is created as soon as QC approves.</span></li>
+        </ul>
+        <p class="built"><b>Built with</b> Node.js, Express, MongoDB, React, React Native (Expo), TypeScript, Azure</p>
+        <div class="avail"><a class="btn sm" href="mailto:vaddikumar809@gmail.com?subject=VerifySnag%20demo">Request demo &amp; code</a><span>Live demo on a call</span></div>
+        <details class="eng">
+          <summary>For engineers: architecture &amp; decisions</summary>
+          <div class="in">
+            <ul>
+              <li><b>Three apps, one rulebook:</b> Express 5 API, React 19 web console and an Expo app share one TypeScript package of types, Zod schemas and business rules, so they can’t disagree.</li>
+              <li><b>Offline-first mobile:</b> edits and photos are queued on the device and uploaded when the connection returns.</li>
+              <li><b>Security:</b> rotating refresh tokens with reuse detection, per-project role checks, signed file URLs, re-encoded image uploads.</li>
+              <li><b>Operations:</b> Application Insights on the API, Sentry on the app, background jobs for clean-up and repair.</li>
+              <li><b>Testing:</b> 1,000+ automated tests across Vitest, Supertest, Jest and Playwright, including integration tests against a real MongoDB.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+      <div class="media">
+        <figure class="frame" style="margin:0"><div class="bar"><i></i><i></i><i></i><span>QC console · inspection detail</span></div><img src="assets/vsnag-inspection.webp" width="1200" height="750" loading="lazy" alt="VerifySnag inspection detail: quality score 78 of 100, all rooms complete, issues by severity with photos."></figure>
+        <div class="phones">
+          <figure class="phone" style="margin:0"><img src="assets/vsnag-app-today.webp" width="400" height="852" loading="lazy" alt="Inspector app: today's flats with progress."></figure>
+          <figure class="phone" style="margin:0"><img src="assets/vsnag-app-checklist.webp" width="400" height="850" loading="lazy" alt="Inspector app: room checklist, step 2 of 3."></figure>
+        </div>
+        <p class="cap">Web console for QC, Android app for inspectors. <span class="zoom-hint">Click any screen to enlarge.</span></p>
+      </div>
+    </article>
+
+    <article class="project reveal" id="schoolconnect">
+      <div>
+        <div class="meta"><span class="pill">Personal project · 2026</span><span class="label">Education</span></div>
+        <h3>SchoolConnect</h3>
+        <p class="summary">Schools send homework through scattered WhatsApp groups and nobody knows who received it. With SchoolConnect, a teacher publishes the day’s work once and every parent gets it by SMS or WhatsApp.</p>
+        <ul class="outcomes">
+          <li><span><b>One click, every parent:</b> a single publish reaches each parent on the channel they agreed to.</span></li>
+          <li><span><b>Proof of delivery:</b> the school sees, per student, whether the message was delivered or failed, and can resend.</span></li>
+          <li><span><b>Many schools, one platform:</b> each school’s data is kept fully separate, with fees, payments and backups built in.</span></li>
+        </ul>
+        <p class="built"><b>Built with</b> Next.js, TypeScript, MongoDB, Tailwind CSS, WhatsApp Cloud API, Azure</p>
+        <div class="avail"><a class="btn sm" href="mailto:vaddikumar809@gmail.com?subject=SchoolConnect%20demo">Request demo &amp; code</a><span>Live demo on a call</span></div>
+        <details class="eng">
+          <summary>For engineers: architecture &amp; decisions</summary>
+          <div class="in">
+            <ul>
+              <li><b>Tenant isolation that fails safe:</b> any school-scoped query without a school filter throws, and the school ID only comes from the signed session.</li>
+              <li><b>No duplicate messages:</b> unique delivery keys plus atomic publish and atomic worker claims.</li>
+              <li><b>Backups:</b> AES-256-GCM encrypted, checksummed, and restored inside one MongoDB transaction after a safety backup.</li>
+            </ul>
+            <ol class="flow" aria-label="How a homework message flows">
+              <li>Teacher publishes the day’s work</li>
+              <li>One message is created per parent and channel</li>
+              <li>A background worker sends it, retrying with backoff</li>
+              <li>SMS / WhatsApp receipts update the status live</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+      <div class="media">
+        <figure class="frame" style="margin:0"><div class="bar"><i></i><i></i><i></i><span>Daily work · delivery to parents</span></div><img src="assets/schoolconnect-delivery.webp" width="1600" height="1000" loading="lazy" alt="SchoolConnect daily work page: homework for 4th class, parent notifications sent by SMS and WhatsApp, and delivery status for each student."></figure>
+        <div class="pair">
+          <figure class="frame" style="margin:0"><img src="assets/schoolconnect-dashboard.webp" width="1600" height="1000" loading="lazy" alt="SchoolConnect school dashboard: sections covered today, parents notified, setup checklist."></figure>
+          <figure class="frame" style="margin:0"><img src="assets/schoolconnect-fees.webp" width="1600" height="1000" loading="lazy" alt="SchoolConnect fees page: total, collected and pending fees with per-student status."></figure>
+        </div>
+        <p class="cap">Delivery status per student, the school dashboard and fee tracking. <span class="zoom-hint">Click any screen to enlarge.</span></p>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -432,24 +399,24 @@ dialog#lb button{position:fixed;top:16px;right:16px;width:40px;height:40px;borde
         <div class="label">Skills</div>
         <h2>Tools I use <em>in production.</em></h2>
       </div>
-      <p>Every item here is in a project above, at work or in my own products.</p>
+      <p>Each one appears in the work above, at a company or in my own products.</p>
     </div>
     <div class="skills reveal">
-      <div class="skill"><h3>Backend</h3><p>Node.js, Express, TypeScript, REST API design, microservices, JWT and role-based access, Zod validation</p></div>
-      <div class="skill"><h3>Database</h3><p>MongoDB and Mongoose: schema design, aggregation pipelines, indexing, transactions</p></div>
-      <div class="skill"><h3>Frontend</h3><p>React, Next.js (App Router), Tailwind CSS, TanStack Query, React Hook Form</p></div>
-      <div class="skill"><h3>Mobile</h3><p>React Native with Expo: offline-first storage, camera and GPS, Android builds</p></div>
-      <div class="skill"><h3>Cloud &amp; delivery</h3><p>Azure App Service, Azure Blob Storage, Azure DevOps, GitHub Actions, Application Insights, Sentry</p></div>
-      <div class="skill"><h3>Testing</h3><p>Vitest, Supertest, Jest, Playwright, Node test runner with in-memory MongoDB</p></div>
-      <div class="skill"><h3>Integrations</h3><p>SAP workflows, WhatsApp Cloud API, DLT SMS gateways, SFTP, PDF and Excel generation</p></div>
-      <div class="skill"><h3>Ways of working</h3><p>Git, Postman, Swagger, Jira, Agile sprints, client demos</p></div>
+      <div class="skill"><h3>Backend</h3><p>Node.js, Express, TypeScript, REST APIs, microservices, JWT and role-based access</p></div>
+      <div class="skill"><h3>Database</h3><p>MongoDB and Mongoose: schema design, aggregation, indexing, transactions</p></div>
+      <div class="skill"><h3>Frontend</h3><p>React, Next.js, Tailwind CSS, TanStack Query, React Hook Form</p></div>
+      <div class="skill"><h3>Mobile</h3><p>React Native with Expo, offline-first apps, Android builds</p></div>
+      <div class="skill"><h3>Cloud &amp; CI/CD</h3><p>Azure App Service, Azure Blob Storage, Azure DevOps, GitHub Actions, Sentry</p></div>
+      <div class="skill"><h3>Testing</h3><p>Vitest, Supertest, Jest, Playwright</p></div>
+      <div class="skill"><h3>Integrations</h3><p>SAP, WhatsApp Cloud API, SMS gateways, SFTP, PDF and Excel generation</p></div>
+      <div class="skill"><h3>Tools</h3><p>Git, Postman, Swagger, Jira</p></div>
     </div>
     <div class="edu reveal">
       <div>
         <h3>B.Tech, Mechanical Engineering</h3>
         <p>Audisankara College of Engineering and Technology</p>
       </div>
-      <span class="note">Mechanical engineer by degree, software developer by choice since 2022.</span>
+      <span class="note">Mechanical engineer by degree, software developer since 2022.</span>
     </div>
   </div>
 </section>
@@ -458,11 +425,13 @@ dialog#lb button{position:fixed;top:16px;right:16px;width:40px;height:40px;borde
   <div class="wrap">
     <div class="label reveal">Contact</div>
     <h2 class="reveal">Let’s talk about <em>your team.</em></h2>
-    <p class="sub reveal">I’m looking for full stack or backend roles in Hyderabad or remote. I’m happy to share notice period and availability on a first call, and to walk you through VerifySnag or SchoolConnect live.</p>
+    <!-- TODO: put your real notice period in this sentence -->
+    <p class="sub reveal">Looking for full stack or backend roles in Hyderabad or remote. I’m happy to discuss notice period and a live demo of either project on a first call.</p>
     <div class="contact-grid reveal">
       <button type="button" id="copy" aria-label="Copy email address"><small>Email · click to copy</small><span id="copy-l">vaddikumar809@gmail.com</span></button>
       <a href="tel:+916300368848"><small>Phone</small><span>+91 63003 68848</span></a>
       <a href="https://www.linkedin.com/in/kumar-vaddi-0a7027194" target="_blank" rel="noopener"><small>LinkedIn</small><span>kumar-vaddi ↗</span></a>
+      <a href="https://github.com/KumarVaddi" target="_blank" rel="noopener"><small>GitHub</small><span>KumarVaddi ↗</span></a>
       <a href="resume.pdf" download="Kumar-Vaddi-Resume.pdf"><small>Resume</small><span>Download PDF ↓</span></a>
     </div>
   </div>
@@ -504,13 +473,13 @@ dialog#lb button{position:fixed;top:16px;right:16px;width:40px;height:40px;borde
 
   var copy = document.getElementById('copy'), label = document.getElementById('copy-l'), email = 'vaddikumar809@gmail.com';
   copy.addEventListener('click', function(){
-    function done(){ label.textContent = 'Copied to clipboard'; setTimeout(function(){ label.textContent = email; }, 1800); }
+    function done(){ label.textContent = 'Copied'; setTimeout(function(){ label.textContent = email; }, 1600); }
     if (navigator.clipboard) navigator.clipboard.writeText(email).then(done, function(){ location.href = 'mailto:' + email; });
     else location.href = 'mailto:' + email;
   });
 
   var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
-  document.querySelectorAll('.shot img, .stage img').forEach(function(img){
+  document.querySelectorAll('.frame img, .phone img').forEach(function(img){
     img.addEventListener('click', function(){
       if (!lb.showModal) return;
       lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt; lb.showModal();
@@ -521,7 +490,7 @@ dialog#lb button{position:fixed;top:16px;right:16px;width:40px;height:40px;borde
   if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(function(n){ n.classList.add('in'); }); return; }
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-  }, {threshold:.08, rootMargin:'0px 0px -40px 0px'});
+  }, {threshold:.06, rootMargin:'0px 0px -40px 0px'});
   document.querySelectorAll('.reveal').forEach(function(n){ io.observe(n); });
 })();
 </script>
