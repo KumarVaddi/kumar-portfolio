@@ -14,7 +14,7 @@ npx serve .
 
 ## Deploy (Vercel)
 
-Hosted on Vercel as a static site. `vercel.json` holds the config.
+Live at https://kumar-portfolio-sage.vercel.app (Vercel, static site). `vercel.json` holds the config.
 
 **From GitHub (recommended):** on vercel.com, choose *Add New → Project*, import `KumarVaddi/kumar-portfolio`, set *Framework Preset* to **Other**, leave the build command and output directory empty, and click *Deploy*. Every push to `main` redeploys automatically.
 
