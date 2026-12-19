@@ -24,3 +24,15 @@ Hosted on Vercel as a static site. `vercel.json` holds the config.
 npx vercel        # preview deploy
 npx vercel --prod # production deploy
 ```
+
+## Resume
+
+`resume.pdf` is generated from `resume.html`. After editing the HTML, regenerate it with Edge or Chrome:
+
+```sh
+msedge --headless=new --no-pdf-header-footer --print-to-pdf=resume.pdf file:///<full-path>/resume.html
+```
+
+## Screenshots
+
+`assets/` holds product screenshots for the case studies (VerifySnag from its `web/public/showcase`, SchoolConnect from its landing page).

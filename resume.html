@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kumar Vaddi · Resume</title>
+<meta name="robots" content="noindex">
+<style>
+@page{size:A4;margin:11mm 13mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Calibri,Arial,sans-serif;font-size:9.2pt;line-height:1.36;color:#16181d}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:24pt;margin:0;letter-spacing:-.01em}
+.role{font-size:10.5pt;font-weight:600;color:#2F49E8;margin:2px 0 6px}
+.contact{font-size:8.8pt;color:#444}
+.contact a{color:inherit;text-decoration:none}
+h2{font-size:8.4pt;letter-spacing:.12em;text-transform:uppercase;color:#2F49E8;margin:10px 0 5px;padding-bottom:2px;border-bottom:1px solid #d9d6cd}
+p{margin:0 0 4px}
+ul{margin:3px 0 0;padding-left:14px}
+li{margin:1.5px 0}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.row b{font-size:10pt}
+.muted{color:#555}
+.when{font-size:8.8pt;color:#555;white-space:nowrap}
+.item{margin-bottom:5px;break-inside:avoid}
+.stack{font-size:8.6pt;color:#555;margin-top:2px}
+.skills{display:grid;grid-template-columns:118px 1fr;gap:2px 10px}
+.skills b{font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <h1>Kumar Vaddi</h1>
+  <div class="role">Full Stack Developer · Node.js, MongoDB, React</div>
+  <div class="contact">Hyderabad, India (open to remote) · <a href="mailto:vaddikumar809@gmail.com">vaddikumar809@gmail.com</a> · +91 63003 68848 · <a href="https://www.linkedin.com/in/kumar-vaddi-0a7027194">linkedin.com/in/kumar-vaddi-0a7027194</a></div>
+</header>
+
+<h2>Summary</h2>
+<p>Full stack developer with 4 years of experience building Node.js, Express, MongoDB and React applications for enterprise (SAP), healthcare, e-commerce, data integration and property inspection clients. Works end to end, from API design and database tuning to React screens, Azure deployment and client communication. Built two complete SaaS products independently: VerifySnag (API, web console and Android app) and SchoolConnect (multi-tenant Next.js platform).</p>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="row"><b>Full Stack Developer · IT Radiant</b><span class="when">Dec 2025 – Present</span></div>
+  <ul>
+    <li><b>iContract (Enterprise, SAP):</b> built Node.js/Express APIs and React screens for contract validation, chargeback processing and automatic credit memo generation, integrated with SAP financial workflows; modular rule engine with thorough error handling.</li>
+    <li><b>ITR Desk (internal):</b> built the ticketing system end to end: REST APIs for tickets, roles and status workflows; role-based access, comments and notifications; live React dashboards for users and admins.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><b>Junior Software Developer · Versatile Commerce LLP</b><span class="when">Nov 2022 – Dec 2025</span></div>
+  <p class="muted">Grew from building backend modules to owning services end to end: Azure deployments and CI/CD (Azure DevOps, GitHub Actions), production monitoring, API documentation and daily client calls.</p>
+  <ul>
+    <li>Cut API response times by up to 40% through MongoDB query optimisation and indexing.</li>
+    <li><b>AM2PM (Healthcare, 2025):</b> home doctor-visit booking with live availability; care records (vitals, prescriptions, visit logs); automated reminders; PDF health reports; microservices for users, doctors, appointments, reporting and notifications.</li>
+    <li><b>AgriFabrix (E-commerce, 2025):</b> seller onboarding and verification, catalogue, cart, orders and payments; layered TypeScript codebase (controllers, services, DTOs); MongoDB aggregations and pagination.</li>
+    <li><b>Automated FTP (Data integration, 2024):</b> scheduled SFTP transfers with retries and failure recovery, removing manual file moves; CSV/XLSX/TXT parsing and conversion; React dashboard for transfers and logs.</li>
+    <li><b>PropChk (Property inspection, 2022–2024):</b> defect workflows with photos, contractor assignment and approvals; dashboards for inspectors, contractors and admins; PDF reports with before/after photos and health scores.</li>
+  </ul>
+</div>
+
+<h2>Personal projects</h2>
+<div class="item">
+  <div class="row"><b>VerifySnag · construction inspection platform</b><span class="when">2026</span></div>
+  <ul>
+    <li>TypeScript monorepo: Express 5 API, React 19 web console and Expo/React Native Android app sharing one package of types, Zod schemas and business rules.</li>
+    <li>Offline-first inspector app (local storage, auto-sync), GPS/time-stamped photos with markup, QC approve/return loop with side-by-side changes, automatic PDF reports, Excel/ZIP exports.</li>
+    <li>Rotating refresh tokens with reuse detection, per-project RBAC, signed file URLs; Application Insights and Sentry; 1,000+ automated tests (Vitest, Supertest, Jest, Playwright).</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><b>SchoolConnect · homework notifications SaaS for schools</b><span class="when">2026</span></div>
+  <ul>
+    <li>Multi-tenant Next.js 16 + MongoDB platform for platform admins, school admins and teachers; tenant isolation enforced at five layers.</li>
+    <li>Notification pipeline: per-parent messages, background worker with retry/backoff, SMS (DLT) and WhatsApp Cloud API delivery receipts, duplicate-proof sends.</li>
+    <li>Fees and payments, Excel import, audit log, AES-256-GCM encrypted backups with transactional restore.</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <b>Backend</b><span>Node.js, Express, TypeScript, REST APIs, microservices, JWT/RBAC, Zod</span>
+  <b>Database</b><span>MongoDB, Mongoose, aggregation, indexing, transactions</span>
+  <b>Frontend &amp; mobile</b><span>React, Next.js, React Native (Expo), Tailwind CSS, TanStack Query, React Hook Form</span>
+  <b>Cloud &amp; CI/CD</b><span>Azure App Service, Azure Blob Storage, Azure DevOps, GitHub Actions, Application Insights, Sentry</span>
+  <b>Testing</b><span>Vitest, Supertest, Jest, Playwright</span>
+  <b>Integrations</b><span>SAP, WhatsApp Cloud API, SMS gateways, SFTP, PDF and Excel generation</span>
+  <b>Tools</b><span>Git, Postman, Swagger, Jira</span>
+  <b>Education</b><span>B.Tech, Mechanical Engineering · Audisankara College of Engineering and Technology</span>
+</div>
+
+</body>
+</html>
